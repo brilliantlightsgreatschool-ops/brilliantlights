@@ -1,4 +1,4 @@
-export type ButtonVariant = "primary" | "accent" | "dark" | "outline" | "whatsapp";
+export type ButtonVariant = "primary" | "accent" | "dark" | "outline" | "outlineLight" | "whatsapp";
 export type ButtonSize = "regular" | "small";
 
 const baseClasses =
@@ -9,6 +9,7 @@ const variantClasses: Record<ButtonVariant, string> = {
   accent: "bg-brand-yellow text-brand-ink hover:bg-[#e3b300]",
   dark: "bg-brand-ink text-white hover:bg-[#091a38]",
   outline: "border-2 border-brand-ink text-brand-ink hover:bg-brand-ink hover:text-white",
+  outlineLight: "border-2 border-white text-white hover:bg-white hover:text-brand-ink",
   whatsapp: "bg-brand-whatsapp text-white hover:bg-[#146236]",
 };
 
@@ -17,6 +18,7 @@ const sizeClasses: Record<ButtonVariant, Record<ButtonSize, string>> = {
   accent: { regular: "px-7 py-[15px]", small: "px-[22px] py-3 text-[15px]" },
   dark: { regular: "px-7 py-[15px]", small: "px-[22px] py-3 text-[15px]" },
   outline: { regular: "px-[26px] py-[13px]", small: "px-5 py-2.5 text-[15px]" },
+  outlineLight: { regular: "px-[26px] py-[13px]", small: "px-5 py-2.5 text-[15px]" },
   whatsapp: { regular: "px-[26px] py-3.5", small: "px-[22px] py-3 text-[15px]" },
 };
 

@@ -55,25 +55,28 @@ export const reasons = [
   },
 ] as const;
 
-export const levels: { name: string; ages: string; photo: string; text: string; tone: Tone }[] = [
+export const levels: { name: string; ages: string; photo: string; image: string; text: string; tone: Tone }[] = [
   {
     name: "Creche",
     ages: "4 to 24 months",
-    photo: "Photo: Creche play time",
+    photo: "Creche children learning at a table with their teacher",
+    image: "/photos/creche.jpg",
     text: "Gentle, attentive care for our youngest children, with songs, play and plenty of cuddles.",
     tone: "cyan",
   },
   {
     name: "Nursery",
     ages: "2 to 5 years",
-    photo: "Photo: Nursery class",
+    photo: "A nursery teacher with her pupils at a shared table",
+    image: "/photos/nursery.jpg",
     text: "Reception, Nursery 1 and Nursery 2 build early language, number sense and social skills through play.",
     tone: "yellow",
   },
   {
     name: "Primary",
     ages: "5 to 10 years",
-    photo: "Photo: Primary class",
+    photo: "Primary pupils at their desks, ready to learn",
+    image: "/photos/primary.jpg",
     text: "Lower Basic and Upper Basic bring together reading, numeracy and creative learning in friendly classrooms.",
     tone: "blue",
   },

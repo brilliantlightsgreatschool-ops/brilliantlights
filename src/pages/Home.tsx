@@ -3,7 +3,7 @@ import { Container } from "../components/Container";
 import { GalleryGrid } from "../components/GalleryGrid";
 import { Photo } from "../components/Photo";
 import { UpcomingEvents } from "../components/UpcomingEvents";
-import { BookIcon, HeartIcon, ShieldIcon, SparkleIcon, WhatsAppIcon } from "../components/Icons";
+import { BookIcon, HeartIcon, ShieldIcon, WhatsAppIcon } from "../components/Icons";
 import { Reveal } from "../components/Reveal";
 import { MapEmbed } from "../components/MapEmbed";
 import { buttonClass, eyebrowClass, sectionHeadingClass } from "../lib/ui";
@@ -20,44 +20,36 @@ const reasonIcons = {
 export default function Home() {
   return (
     <>
-      <section className="overflow-hidden bg-brand-sky">
-        <Container className="flex flex-wrap items-center gap-12 pb-14 pt-10 md:pb-[84px] md:pt-[72px]">
-          <div className="flex min-w-[280px] flex-[1_1_480px] flex-col items-start gap-6">
-            <span className="rounded-full border border-[#f4d35e] bg-brand-butter px-4 py-1.5 text-sm font-bold motion-safe:animate-rise">
-              Ages 4 months to 10 years
-            </span>
-            <h1 className="font-display text-[42px] font-extrabold leading-[1.04] tracking-[-0.02em] motion-safe:animate-rise motion-safe:[animation-delay:120ms] md:text-[62px]">
-              A happy place to learn, grow and shine.
-            </h1>
-            <p className="max-w-[520px] text-[19px] text-brand-muted motion-safe:animate-rise motion-safe:[animation-delay:240ms]">
-              Brilliant Lights Great School in Agege, Lagos welcomes children from the creche to Upper Basic, in a warm
-              place where kids grow happy.
-            </p>
-            <div className="flex flex-wrap gap-3.5 motion-safe:animate-rise motion-safe:[animation-delay:360ms]">
-              <Link to="/admissions" className={buttonClass("primary")}>
-                How to apply
-              </Link>
-              <a href="#visit" className={buttonClass("outline")}>
-                Visit our school
-              </a>
-            </div>
+      <section className="relative overflow-hidden bg-brand-ink">
+        <img
+          src="/photos/hero.jpg"
+          alt="Brilliant Lights pupils smiling in their classroom"
+          fetchPriority="high"
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-brand-ink/70" aria-hidden="true" />
+        <Container className="relative flex min-h-[560px] flex-col justify-center gap-6 pb-24 pt-14 text-white md:min-h-[640px] md:pb-28 md:pt-[88px]">
+          <span className="w-fit rounded-full border border-[#f4d35e] bg-brand-butter px-4 py-1.5 text-sm font-bold text-brand-ink motion-safe:animate-rise">
+            Ages 4 months to 10 years
+          </span>
+          <h1 className="max-w-[720px] font-display text-[42px] font-extrabold leading-[1.04] tracking-[-0.02em] motion-safe:animate-rise motion-safe:[animation-delay:120ms] md:text-[62px]">
+            A happy place to learn, grow and shine.
+          </h1>
+          <p className="max-w-[560px] text-[19px] text-white/90 motion-safe:animate-rise motion-safe:[animation-delay:240ms]">
+            Brilliant Lights Great School in Agege, Lagos welcomes children from the creche to Upper Basic, in a warm
+            place where kids grow happy.
+          </p>
+          <div className="flex flex-wrap gap-3.5 motion-safe:animate-rise motion-safe:[animation-delay:360ms]">
+            <Link to="/admissions" className={buttonClass("accent")}>
+              How to apply
+            </Link>
+            <a href="#visit" className={buttonClass("outlineLight")}>
+              Visit our school
+            </a>
           </div>
-          <div className="relative min-w-[280px] flex-[1_1_420px] motion-safe:animate-rise motion-safe:[animation-delay:200ms]">
-            <div className="absolute -right-[30px] -top-5 hidden h-[150px] w-[150px] rounded-full bg-brand-yellow motion-safe:animate-float md:block" />
-            <div className="absolute -bottom-6 left-2.5 hidden h-[110px] w-[110px] rounded-full bg-brand-cyan motion-safe:animate-float-slow md:block" />
-            <SparkleIcon size={34} className="absolute -left-3 top-2 hidden text-brand-yellow motion-safe:animate-twinkle md:block" />
-            <SparkleIcon size={24} className="absolute -top-8 left-1/3 hidden text-brand-cyan motion-safe:animate-twinkle motion-safe:[animation-delay:1s] md:block" />
-            <SparkleIcon size={22} className="absolute -right-8 bottom-24 hidden text-brand-yellow motion-safe:animate-twinkle motion-safe:[animation-delay:2s] md:block" />
-            <Photo
-              label="Photo: Pupils at play"
-              ratio="4/3"
-              shape="soft"
-              className="relative md:aspect-auto md:h-[440px]"
-            />
-            <div className="relative mt-4 w-fit rounded-[20px] bg-white px-[22px] py-4 shadow-[0_10px_30px_rgba(16,42,80,0.16)] motion-safe:animate-float-slow md:absolute md:-left-4 md:bottom-10 md:mt-0">
-              <div className="text-[13px] font-bold text-brand-muted">Office and visiting hours</div>
-              <div className="font-display text-[22px] font-extrabold">{school.officeHoursShort}</div>
-            </div>
+          <div className="w-fit rounded-[20px] bg-white px-[22px] py-4 text-brand-ink shadow-[0_10px_30px_rgba(16,42,80,0.25)] motion-safe:animate-rise motion-safe:[animation-delay:480ms] md:absolute md:bottom-8 md:right-6">
+            <div className="text-[13px] font-bold text-brand-muted">Office and visiting hours</div>
+            <div className="font-display text-[22px] font-extrabold">{school.officeHoursShort}</div>
           </div>
         </Container>
       </section>
@@ -116,7 +108,7 @@ export default function Home() {
                 delayMs={levelIndex * 120}
                 className="flex min-w-[260px] flex-[1_1_300px] flex-col gap-3 rounded-[28px] bg-white p-7 shadow-[0_6px_24px_rgba(16,42,80,0.08)]"
               >
-                <Photo label={level.photo} ratio="16/9" tone={level.tone} />
+                <Photo label={level.photo} src={level.image} ratio="16/9" tone={level.tone} />
                 <h3 className="font-display text-2xl font-bold">{level.name}</h3>
                 <div className="font-bold text-brand-teal">{level.ages}</div>
                 <p className="text-brand-muted">{level.text}</p>

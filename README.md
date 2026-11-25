@@ -41,5 +41,3 @@ Query hooks (`src/lib/queries.ts`). Photos are resized and cropped by Sanity's i
 Any static host works (Cloudflare Pages, Netlify). Build command `npm run build`, output folder `dist`.
 `public/_redirects` makes page links like `/about` work on Netlify and Cloudflare Pages. Register the domain and
 hosting in the school's own name and add Deolu as administrator.
-# brilliantlightsgreatschool
-# brilliantlights

@@ -20,6 +20,16 @@ const principles = [
   },
 ];
 
+const welcomeLetter = [
+  "It gives me immense joy to welcome you to Brilliant Lights School.",
+  "The establishment of Brilliant Lights School is rooted in a deep passion for children and a strong belief that every child deserves an opportunity to discover their abilities, develop their talents and become the very best version of themselves.",
+  "As a parent and educationist, I appreciate that entrusting your child to our care is one of the most important decisions you make as a parent, and this we do not take lightly.",
+  "Our philosophy \u2013 \u2018where kids grow happy\u2019 \u2013 reflects our commitment to creating an environment where children feel safe, loved, confident and excited about learning. We believe a happy child learns better, grows stronger and develops the confidence to face the world with courage.",
+  "Our dedicated team works tirelessly for every child. We believe that education is a partnership between the school and home, and as such we look forward to working closely with our parents and guardians to nurture, guide and inspire the next generation of leaders, innovators and nation builders.",
+  "To our existing parents, thank you for allowing us to be a part of your child\u2019s journey of growth and discovery.",
+  "Together, let us raise bright minds and strong character who will illuminate the world.",
+];
+
 export default function About() {
   return (
     <>
@@ -42,7 +52,7 @@ export default function About() {
             </p>
           </div>
           <div className="min-w-[280px] flex-[1_1_440px]">
-            <Photo label="Photo: The Brilliant Lights campus" ratio="4/3" shape="soft" />
+            <Photo label="Brilliant Lights pupils at morning assembly in the school compound" src="/photos/campus.jpg" ratio="4/3" shape="soft" />
           </div>
         </Container>
       </section>
@@ -64,18 +74,23 @@ export default function About() {
       </section>
 
       <section className="bg-brand-cream py-16 md:py-20">
-        <Container className="flex flex-wrap items-center gap-12">
+        <Container className="flex flex-wrap items-start gap-12">
           <div className="w-[300px] max-w-full flex-[0_1_300px]">
             <Photo label="Photo of the proprietress" src="/leaders/proprietress.jpg" ratio="1/1" shape="circle" tone="yellow" />
           </div>
-          <div className="flex min-w-[280px] flex-[1_1_440px] flex-col gap-3.5">
-            <div className={eyebrowClass}>A WORD FROM THE HEAD</div>
+          <div className="flex min-w-[280px] max-w-[720px] flex-[1_1_440px] flex-col gap-3.5">
+            <div className={eyebrowClass}>A WELCOME ADDRESS FROM THE PROPRIETRESS</div>
             <h2 className="font-display text-[30px] font-extrabold leading-[1.15] md:text-[34px]">Welcome to our school family</h2>
-            <p className="text-brand-muted">
-              [WELCOME MESSAGE: a short note from the head or proprietor inviting parents to visit.]
-            </p>
-            <div className="font-extrabold">
-              [Name], <span className="font-semibold text-brand-muted">Proprietress</span>
+            <p className="font-bold">Dear Parents, Guardians and Prospective Families,</p>
+            {welcomeLetter.map((paragraph) => (
+              <p key={paragraph} className="text-brand-muted">
+                {paragraph}
+              </p>
+            ))}
+            <div className="mt-1">
+              <div className="text-brand-muted">Thank you,</div>
+              <div className="font-extrabold">The Proprietress</div>
+              <div className="font-semibold text-brand-muted">Brilliant Lights School</div>
             </div>
           </div>
         </Container>
