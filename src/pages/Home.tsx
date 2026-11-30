@@ -23,7 +23,7 @@ export default function Home() {
     <>
       <Seo
         title="Brilliant Lights Great School | Creche, Nursery and Primary School in Agege, Lagos"
-        description="Creche, nursery and primary school in Agege, Lagos for children from 4 months to 10 years. Caring teachers, a safe campus and a happy place to learn."
+        description="Creche, nursery and primary school in Agege, Lagos for children from 3 months to 10 years. Caring teachers, a safe campus and a happy place to learn."
         path="/"
       />
       <section className="relative overflow-hidden bg-brand-ink">
@@ -36,7 +36,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-brand-ink/70" aria-hidden="true" />
         <Container className="relative flex min-h-[560px] flex-col justify-center gap-6 pb-24 pt-14 text-white md:min-h-[640px] md:pb-28 md:pt-[88px]">
           <span className="w-fit rounded-full border border-[#f4d35e] bg-brand-butter px-4 py-1.5 text-sm font-bold text-brand-ink motion-safe:animate-rise">
-            Ages 4 months to 10 years
+            Ages 3 months to 10 years
           </span>
           <h1 className="max-w-[720px] font-display text-[42px] font-extrabold leading-[1.04] tracking-[-0.02em] motion-safe:animate-rise motion-safe:[animation-delay:120ms] md:text-[62px]">
             A happy place to learn, grow and shine.

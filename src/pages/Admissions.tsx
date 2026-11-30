@@ -20,7 +20,7 @@ export default function Admissions() {
       <PageBanner
         crumb="Admissions"
         title="Admissions"
-        intro="We welcome children from 4 months to 10 years, from the creche to Upper Basic. Here is how admission works and what to bring."
+        intro="We welcome children from 3 months to 10 years, from the creche to Upper Basic. Here is how admission works and what to bring."
       />
 
       <section className="pb-6 pt-14 md:pt-[72px]">

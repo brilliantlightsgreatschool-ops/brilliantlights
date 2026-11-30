@@ -10,10 +10,7 @@ export const navItems: NavItem[] = [
   { label: "Contact", to: "/contact" },
 ];
 
-export const headerCta: NavItem = {
-  label: "Book a school visit",
-  to: "/contact",
-};
+export const headerCta: NavItem = { label: "Book a school visit", to: "/contact" };
 
 export const footerColumns: FooterColumn[] = [
   {
@@ -27,16 +24,12 @@ export const footerColumns: FooterColumn[] = [
   },
   {
     title: "Get in touch",
-    links: [
-      { label: school.address },
-      { label: school.phone, href: school.phoneHref },
-      { label: school.email, href: `mailto:${school.email}` },
-    ],
+    links: [{ label: school.address }, { label: school.phone, href: school.phoneHref }, { label: school.email, href: `mailto:${school.email}` }],
   },
 ];
 
 export const stats = [
-  { value: "4 months", label: "Youngest age we welcome" },
+  { value: "3 months", label: "Youngest age we welcome" },
   { value: "6", label: "Class levels, Creche to Upper Basic" },
   { value: "7am to 6pm", label: "Monday to Friday, office and visiting hours" },
 ];
@@ -56,20 +49,13 @@ export const reasons = [
   },
   {
     title: "A safe campus",
-    text: "Caring staff and careful pick-up and drop-off give parents peace of mind from the very first day.",
+    text: "CCTV cameras across the premises, caring staff and careful pick-up and drop-off give parents peace of mind from the very first day.",
     cardClass: "bg-brand-mist",
     icon: "shield",
   },
 ] as const;
 
-export const levels: {
-  name: string;
-  ages: string;
-  photo: string;
-  image: string;
-  text: string;
-  tone: Tone;
-}[] = [
+export const levels: { name: string; ages: string; photo: string; image: string; text: string; tone: Tone }[] = [
   {
     name: "Creche",
     ages: "3 to 24 months",
@@ -95,6 +81,7 @@ export const levels: {
     tone: "blue",
   },
 ];
+
 
 export const homeGalleryCaptions = [
   "Classroom time",
@@ -129,24 +116,9 @@ export const leaders = [
 ];
 
 export const entryLevels = [
-  {
-    name: "Creche",
-    ages: "3 to 24 months",
-    classes: "Creche",
-    cardClass: "bg-brand-aqua",
-  },
-  {
-    name: "Nursery",
-    ages: "2 to 5 years",
-    classes: "Reception (2 to 3), Nursery 1 (3 to 4), Nursery 2 (4 to 5)",
-    cardClass: "bg-brand-butter",
-  },
-  {
-    name: "Primary",
-    ages: "5 to 10 years",
-    classes: "Lower Basic (5 to 7), Upper Basic (8 to 10)",
-    cardClass: "bg-brand-mist",
-  },
+  { name: "Creche", ages: "3 to 24 months", classes: "Creche", cardClass: "bg-brand-aqua" },
+  { name: "Nursery", ages: "2 to 5 years", classes: "Reception (2 to 3), Nursery 1 (3 to 4), Nursery 2 (4 to 5)", cardClass: "bg-brand-butter" },
+  { name: "Primary", ages: "5 to 10 years", classes: "Lower Basic (5 to 7), Upper Basic (8 to 10)", cardClass: "bg-brand-mist" },
 ];
 
 export const bringList = [
