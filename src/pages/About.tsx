@@ -51,17 +51,28 @@ export default function About() {
             <div className={eyebrowClass}>OUR STORY</div>
             <h2 className={sectionHeadingClass}>How Brilliant Lights began</h2>
             <p className="text-brand-muted">
-              Brilliant Lights began in June 2016 as a creche in Agege, a safe and loving place for the youngest children to learn, play and grow happy.
+              Brilliant Lights began in June 2016 as a creche in Agege, a safe
+              and loving place for the youngest children to learn, play and grow
+              happy.
             </p>
             <p className="text-brand-muted">
-              Today, Brilliant Lights Great School welcomes children from 3 months to 10 years, from the creche through nursery to primary. Our promise is the same as ever: where kids grow happy. Parents are always welcome to visit, Monday to Friday, 7am to 6pm.
+              Today, Brilliant Lights Great School welcomes children from 3
+              months to 10 years, from the creche through nursery to primary.
+              Our promise is the same as ever: where kids grow happy. Parents
+              are always welcome to visit, Monday to Friday, 7am to 6pm.
             </p>
             <p className="text-brand-muted">
-              Safety comes first. The school premises are monitored by CCTV cameras, so parents can trust that their children are safe.
+              Safety comes first. The school premises are monitored by CCTV
+              cameras, so parents can trust that their children are safe.
             </p>
           </div>
           <div className="min-w-[280px] flex-[1_1_440px]">
-            <Photo label="Brilliant Lights pupils at morning assembly in the school compound" src="/photos/campus.jpg" ratio="4/3" shape="soft" />
+            <Photo
+              label="Brilliant Lights pupils at morning assembly in the school compound"
+              src="/photos/campus.jpg"
+              ratio="4/3"
+              shape="soft"
+            />
           </div>
         </Container>
       </section>
@@ -75,7 +86,9 @@ export default function About() {
               delayMs={principleIndex * 120}
               className={`min-w-[260px] flex-[1_1_300px] rounded-[28px] p-8 ${principle.cardClass}`}
             >
-              <h3 className={`${cardHeadingClass} mb-2.5`}>{principle.title}</h3>
+              <h3 className={`${cardHeadingClass} mb-2.5`}>
+                {principle.title}
+              </h3>
               <p className="text-brand-muted">{principle.text}</p>
             </Reveal>
           ))}
@@ -85,12 +98,24 @@ export default function About() {
       <section className="bg-brand-cream py-16 md:py-20">
         <Container className="flex flex-wrap items-start gap-12">
           <div className="w-[300px] max-w-full flex-[0_1_300px]">
-            <Photo label="Photo of Mrs Titilayo Olufade, the proprietress" src="/leaders/proprietress.jpg" ratio="1/1" shape="circle" tone="yellow" />
+            <Photo
+              label="Photo of Mrs Titilola Olufade, the proprietress"
+              src="/leaders/proprietress.jpg"
+              ratio="1/1"
+              shape="circle"
+              tone="yellow"
+            />
           </div>
           <div className="flex min-w-[280px] max-w-[720px] flex-[1_1_440px] flex-col gap-3.5">
-            <div className={eyebrowClass}>A WELCOME ADDRESS FROM THE PROPRIETRESS</div>
-            <h2 className="font-display text-[30px] font-extrabold leading-[1.15] md:text-[34px]">Welcome to our school family</h2>
-            <p className="font-bold">Dear Parents, Guardians and Prospective Families,</p>
+            <div className={eyebrowClass}>
+              A WELCOME ADDRESS FROM THE PROPRIETRESS
+            </div>
+            <h2 className="font-display text-[30px] font-extrabold leading-[1.15] md:text-[34px]">
+              Welcome to our school family
+            </h2>
+            <p className="font-bold">
+              Dear Parents, Guardians and Prospective Families,
+            </p>
             {welcomeLetter.map((paragraph) => (
               <p key={paragraph} className="text-brand-muted">
                 {paragraph}
@@ -98,9 +123,11 @@ export default function About() {
             ))}
             <div className="mt-1">
               <div className="text-brand-muted">Thank you,</div>
-              <div className="font-extrabold">Mrs Titilayo Olufade</div>
+              <div className="font-extrabold">Mrs Titilola Olufade</div>
               <div className="font-semibold text-brand-teal">Proprietress</div>
-              <div className="font-semibold text-brand-muted">Brilliant Lights School</div>
+              <div className="font-semibold text-brand-muted">
+                Brilliant Lights School
+              </div>
             </div>
           </div>
         </Container>
@@ -109,7 +136,9 @@ export default function About() {
       <section className="pb-16 pt-14 md:pt-[88px]">
         <Container>
           <div className={eyebrowClass}>LEADERSHIP</div>
-          <h2 className={`${sectionHeadingClass} mb-7 mt-2`}>The people who lead us</h2>
+          <h2 className={`${sectionHeadingClass} mb-7 mt-2`}>
+            The people who lead us
+          </h2>
           <div className="flex flex-wrap justify-center gap-6">
             {leaders.map((leader, index) => (
               <Reveal
@@ -119,8 +148,15 @@ export default function About() {
                 delayMs={index * 100}
                 className="flex min-w-[220px] flex-[0_1_340px] flex-col gap-2 rounded-[28px] border border-brand-line bg-white p-6 shadow-[0_6px_24px_rgba(16,42,80,0.08)]"
               >
-                <Photo label={`Photo of ${leader.name}`} src={leader.photo} ratio="1/1" tone={toneAt(index)} />
-                <h3 className="mt-2 font-display text-[22px] font-bold">{leader.name}</h3>
+                <Photo
+                  label={`Photo of ${leader.name}`}
+                  src={leader.photo}
+                  ratio="1/1"
+                  tone={toneAt(index)}
+                />
+                <h3 className="mt-2 font-display text-[22px] font-bold">
+                  {leader.name}
+                </h3>
               </Reveal>
             ))}
           </div>
