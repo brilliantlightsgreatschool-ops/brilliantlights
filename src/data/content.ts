@@ -10,7 +10,10 @@ export const navItems: NavItem[] = [
   { label: "Contact", to: "/contact" },
 ];
 
-export const headerCta: NavItem = { label: "Book a school visit", to: "/contact" };
+export const headerCta: NavItem = {
+  label: "Book a school visit",
+  to: "/contact",
+};
 
 export const footerColumns: FooterColumn[] = [
   {
@@ -24,7 +27,11 @@ export const footerColumns: FooterColumn[] = [
   },
   {
     title: "Get in touch",
-    links: [{ label: school.address }, { label: school.phone, href: school.phoneHref }, { label: school.email, href: `mailto:${school.email}` }],
+    links: [
+      { label: school.address },
+      { label: school.phone, href: school.phoneHref },
+      { label: school.email, href: `mailto:${school.email}` },
+    ],
   },
 ];
 
@@ -55,10 +62,17 @@ export const reasons = [
   },
 ] as const;
 
-export const levels: { name: string; ages: string; photo: string; image: string; text: string; tone: Tone }[] = [
+export const levels: {
+  name: string;
+  ages: string;
+  photo: string;
+  image: string;
+  text: string;
+  tone: Tone;
+}[] = [
   {
     name: "Creche",
-    ages: "4 to 24 months",
+    ages: "3 to 24 months",
     photo: "Creche children learning at a table with their teacher",
     image: "/photos/creche.jpg",
     text: "Gentle, attentive care for our youngest children, with songs, play and plenty of cuddles.",
@@ -81,7 +95,6 @@ export const levels: { name: string; ages: string; photo: string; image: string;
     tone: "blue",
   },
 ];
-
 
 export const homeGalleryCaptions = [
   "Classroom time",
@@ -108,19 +121,32 @@ export const galleryCaptions = [
 ];
 
 export const leaders = [
-  { name: "[Name]", role: "[Role]", photo: "/leaders/leader-1.jpg" },
-  { name: "[Name]", role: "[Role]", photo: "/leaders/leader-2.jpg" },
-  { name: "[Name]", role: "[Role]", photo: "/leaders/leader-3.jpg" },
-  { name: "[Name]", role: "[Role]", photo: "/leaders/leader-4.jpg" },
+  { name: "Mrs Titilayo Olufade", photo: "/leaders/proprietress.jpg" },
+  { name: "Mrs Blessing Oduneye", photo: "/leaders/leader-1.jpg" },
+  { name: "Mrs Vivian Kelechi-Evunobi", photo: "/leaders/leader-3.jpg" },
+  { name: "Mrs Philomena Alfred", photo: "/leaders/leader-4.jpg" },
+  { name: "Mrs Funmi Olagbende", photo: "/leaders/leader-2.jpg" },
 ];
 
-/** Describes a leader photo until the school supplies names. Replace with "Photo of <name>". */
-export const leaderPhotoLabel = "Brilliant Lights school leader";
-
 export const entryLevels = [
-  { name: "Creche", ages: "4 to 24 months", classes: "Creche", cardClass: "bg-brand-aqua" },
-  { name: "Nursery", ages: "2 to 5 years", classes: "Reception (2 to 3), Nursery 1 (3 to 4), Nursery 2 (4 to 5)", cardClass: "bg-brand-butter" },
-  { name: "Primary", ages: "5 to 10 years", classes: "Lower Basic (5 to 7), Upper Basic (8 to 10)", cardClass: "bg-brand-mist" },
+  {
+    name: "Creche",
+    ages: "3 to 24 months",
+    classes: "Creche",
+    cardClass: "bg-brand-aqua",
+  },
+  {
+    name: "Nursery",
+    ages: "2 to 5 years",
+    classes: "Reception (2 to 3), Nursery 1 (3 to 4), Nursery 2 (4 to 5)",
+    cardClass: "bg-brand-butter",
+  },
+  {
+    name: "Primary",
+    ages: "5 to 10 years",
+    classes: "Lower Basic (5 to 7), Upper Basic (8 to 10)",
+    cardClass: "bg-brand-mist",
+  },
 ];
 
 export const bringList = [

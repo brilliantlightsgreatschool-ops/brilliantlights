@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Seo } from "../components/Seo";
 import { Container } from "../components/Container";
 import { GalleryGrid } from "../components/GalleryGrid";
 import { Photo } from "../components/Photo";
@@ -9,7 +10,7 @@ import { MapEmbed } from "../components/MapEmbed";
 import { buttonClass, eyebrowClass, sectionHeadingClass } from "../lib/ui";
 import { school } from "../lib/school";
 import { toneAt } from "../lib/tones";
-import { leaderPhotoLabel, leaders, levels, reasons, stats } from "../data/content";
+import { leaders, levels, reasons, stats } from "../data/content";
 
 const reasonIcons = {
   heart: HeartIcon,
@@ -20,6 +21,11 @@ const reasonIcons = {
 export default function Home() {
   return (
     <>
+      <Seo
+        title="Brilliant Lights Great School | Creche, Nursery and Primary School in Agege, Lagos"
+        description="Creche, nursery and primary school in Agege, Lagos for children from 4 months to 10 years. Caring teachers, a safe campus and a happy place to learn."
+        path="/"
+      />
       <section className="relative overflow-hidden bg-brand-ink">
         <img
           src="/photos/hero.jpg"
@@ -146,11 +152,11 @@ export default function Home() {
               More about us →
             </Link>
           </Reveal>
-          <div className="flex flex-wrap gap-6">
+          <div className="flex flex-wrap justify-center gap-6">
             {leaders.map((leader, index) => (
-              <Reveal key={leader.name} delayMs={index * 100} className="min-w-[200px] flex-[1_1_220px] text-center">
+              <Reveal key={leader.name} delayMs={index * 100} className="min-w-[180px] flex-[0_1_200px] text-center">
                 <Photo
-                  label={leaderPhotoLabel}
+                  label={`Photo of ${leader.name}`}
                   src={leader.photo}
                   ratio="1/1"
                   shape="circle"
@@ -158,7 +164,6 @@ export default function Home() {
                   className="mx-auto mb-3.5 w-40!"
                 />
                 <div className="font-display text-xl font-bold">{leader.name}</div>
-                <div className="text-brand-muted">{leader.role}</div>
               </Reveal>
             ))}
           </div>

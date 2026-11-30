@@ -1,1 +1,7 @@
-/* /index.html 200
+# Real pages return 200. Anything else shows the app's "not found" page with a true 404 status.
+/            /index.html   200
+/about       /index.html   200
+/admissions  /index.html   200
+/gallery     /index.html   200
+/contact     /index.html   200
+/*           /index.html   404

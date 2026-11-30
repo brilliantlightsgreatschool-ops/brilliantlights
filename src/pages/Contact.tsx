@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Reveal } from "../components/Reveal";
+import { Seo } from "../components/Seo";
 import { Container } from "../components/Container";
 import { EnquiryForm } from "../components/EnquiryForm";
 import { WhatsAppIcon } from "../components/Icons";
@@ -18,6 +19,11 @@ const detailCards = [
 export default function Contact() {
   return (
     <>
+      <Seo
+        title="Contact and Visit Us | Brilliant Lights Great School, Agege"
+        description="Call, WhatsApp or visit Brilliant Lights Great School at Oladoje Street, Off Abattoir Road, Agege, Lagos. Open Monday to Friday, 7am to 6pm."
+        path="/contact"
+      />
       <PageBanner
         crumb="Contact"
         title="Contact us"

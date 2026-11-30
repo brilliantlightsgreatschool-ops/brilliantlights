@@ -1,3 +1,4 @@
+import { Seo } from "../components/Seo";
 import { Container } from "../components/Container";
 import { CtaBand } from "../components/CtaBand";
 import { PageBanner } from "../components/PageBanner";
@@ -6,6 +7,11 @@ import { GalleryGrid } from "../components/GalleryGrid";
 export default function Gallery() {
   return (
     <>
+      <Seo
+        title="Gallery | Brilliant Lights Great School, Agege"
+        description="Photos of classrooms, events and everyday school life at Brilliant Lights Great School in Agege, Lagos."
+        path="/gallery"
+      />
       <PageBanner
         crumb="Gallery"
         title="Gallery"

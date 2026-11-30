@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { AdmissionFormDownload } from "../components/AdmissionFormDownload";
 import { Reveal } from "../components/Reveal";
+import { Seo } from "../components/Seo";
 import { Container } from "../components/Container";
 import { WhatsAppIcon } from "../components/Icons";
 import { PageBanner } from "../components/PageBanner";
@@ -11,6 +12,11 @@ import { admissionSteps, bringList, entryLevels } from "../data/content";
 export default function Admissions() {
   return (
     <>
+      <Seo
+        title="Admissions | Brilliant Lights Great School, Agege"
+        description="How to enrol your child at Brilliant Lights Great School in Agege, Lagos. See the admission steps, what to bring and download the enrolment form."
+        path="/admissions"
+      />
       <PageBanner
         crumb="Admissions"
         title="Admissions"
